@@ -1,0 +1,2 @@
+# NFS exports (intentionally insecure fixture)
+/data *(rw,sync,no_subtree_check)

@@ -1,0 +1,2 @@
+# sshd config (grey fixture: near-miss, must stay silent)
+PermitRootLogin prohibit-password

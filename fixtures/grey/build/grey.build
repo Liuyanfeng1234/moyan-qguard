@@ -1,0 +1,3 @@
+# grey buildfile: near-miss lines, must stay silent
+[type=dir] /tmp perms=1777
+[type=dir] /data perms=0775

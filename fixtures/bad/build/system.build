@@ -1,0 +1,7 @@
+# sample QNX buildfile excerpt (intentionally insecure fixture)
+[type=dir] /tmp perms=0777
+[type=dir] /data perms=0755
+[type=file] /bin/helper perms=4755
+[type=file] /etc/motd perms=0644
+[type=file] /etc/shadow perms=0644
+[type=dir] /etc/app perms=0775

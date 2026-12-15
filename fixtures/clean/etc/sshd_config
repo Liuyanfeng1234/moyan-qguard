@@ -1,0 +1,5 @@
+# sshd config (clean fixture)
+Port 22
+PermitRootLogin no
+PermitEmptyPasswords no
+PasswordAuthentication no

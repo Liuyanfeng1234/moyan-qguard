@@ -1,0 +1,4 @@
+# sshd config (intentionally insecure fixture)
+Port 22
+PermitRootLogin yes
+PasswordAuthentication no

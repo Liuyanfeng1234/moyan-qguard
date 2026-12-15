@@ -1,0 +1,2 @@
+# NFS exports (grey fixture: subnet-specific, must stay silent)
+/srv/share 192.168.1.0/24(ro,sync)
